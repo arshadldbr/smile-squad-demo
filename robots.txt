@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /smile-squad-demo/
+
+Sitemap: https://arshadldbr.github.io/smile-squad-demo/sitemap.xml
